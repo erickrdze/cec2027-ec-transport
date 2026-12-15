@@ -241,6 +241,18 @@
     .person .role { color: var(--green); font-size: .76rem; font-weight: 700; }
     .person-links { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
     .person-links a { overflow-wrap: anywhere; font-size: .78rem; font-weight: 700; line-height: 1.35; }
+    main .funding { padding: 32px 0; }
+    .funding h2 { margin-bottom: 16px; font-size: 1.3rem; }
+    .funding-content {
+      display: grid;
+      grid-template-columns: 220px minmax(0, 1fr);
+      align-items: start;
+      gap: 24px;
+      max-width: 1000px;
+    }
+    .funding-content img { display: block; width: 220px; max-width: 100%; height: auto; }
+    .funding-content p { margin-bottom: 8px; }
+    .funding-content .funding-disclaimer { margin-bottom: 0; color: var(--muted); font-size: .875rem; }
     @media (min-width: 821px) and (max-width: 1100px) {
       .people { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .people .person:last-child { grid-column: 1 / -1; width: calc(50% - 8px); justify-self: center; }
@@ -282,6 +294,7 @@
       .dates-table td { padding: 1px 0 10px; border-bottom: 1px solid var(--line); }
       .person { grid-template-columns: 96px minmax(0, 1fr); gap: 14px; min-height: 0; padding: 16px; }
       .person img { width: 96px; height: 96px; }
+      .funding-content { grid-template-columns: 1fr; gap: 16px; }
     }
     @media (max-width: 390px) {
       .person { grid-template-columns: 1fr; }
@@ -407,6 +420,18 @@
           <article class="person"><img src="images/erick.webp" width="384" height="384" alt="Portrait of Erick Rodríguez-Esparza" loading="lazy"><div><h3>Erick Rodríguez-Esparza</h3><p>University of Deusto<br>Spain</p><p class="expertise">Evolutionary Computation &bull; Intelligent Transportation Systems</p><p class="role">Corresponding organiser</p><div class="person-links"><a href="mailto:erick.rodriguez@deusto.es">erick.rodriguez@deusto.es</a><a href="https://erickrdze.github.io/" target="_blank" rel="noreferrer" aria-label="Research profile of Erick Rodríguez-Esparza">Research profile</a></div></div></article>
           <article class="person"><img src="images/diego.webp" width="384" height="384" alt="Portrait of Diego Oliva" loading="lazy"><div><h3>Diego Oliva</h3><p>Universidad de Guadalajara<br>Mexico</p><p class="expertise">Evolutionary Computation &bull; Swarm and Hybrid Metaheuristics</p><div class="person-links"><a href="mailto:diego.oliva@cucei.udg.mx">diego.oliva@cucei.udg.mx</a><a href="https://diegoliva.com/" target="_blank" rel="noreferrer" aria-label="Research profile of Diego Oliva">Research profile</a></div></div></article>
           <article class="person"><img src="images/gregor.webp" width="384" height="384" alt="Portrait of Gregor Papa" loading="lazy"><div><h3>Gregor Papa</h3><p>Jožef Stefan Institute<br>Slovenia</p><p class="expertise">Metaheuristic Optimisation &bull; Adaptive Algorithms</p><div class="person-links"><a href="mailto:gregor.papa@ijs.si">gregor.papa@ijs.si</a><a href="https://cs.ijs.si/papa/" target="_blank" rel="noreferrer" aria-label="Research profile of Gregor Papa">Research profile</a></div></div></article>
+        </div>
+      </div>
+    </section>
+    <section class="funding" aria-labelledby="funding-heading">
+      <div class="wrap">
+        <h2 id="funding-heading">Funding acknowledgement</h2>
+        <div class="funding-content">
+          <img src="images/eu-funded-en.png" width="4125" height="919" alt="Funded by the European Union" loading="lazy">
+          <div>
+            <p>The <a href="https://cordis.europa.eu/project/id/101269278">AcceptRemote</a> project has received funding from the European Union’s Horizon Europe research and innovation programme under Grant Agreement No. 101269278.</p>
+            <p class="funding-disclaimer">Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the European Climate, Infrastructure and Environment Executive Agency (CINEA). Neither the European Union nor CINEA can be held responsible for them.</p>
+          </div>
         </div>
       </div>
     </section>
