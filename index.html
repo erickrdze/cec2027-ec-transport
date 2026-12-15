@@ -3,8 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Proposed IEEE CEC 2027 Special Session on Evolutionary Computation for Sustainable Transportation and Logistics, ECSTL 2027.">
-  <title>ECSTL 2027 | Proposed IEEE CEC Special Session</title>
+  <title>ECSTL 2027 | IEEE CEC 2027 Special Session</title>
+  <meta name="description" content="Call for papers for the accepted IEEE CEC 2027 Special Session on Evolutionary Computation for Sustainable Transportation and Logistics. Full papers are due 28 February 2027.">
+  <link rel="canonical" href="https://erickrdze.github.io/cec2027-ec-transport/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ECSTL 2027 | IEEE CEC 2027 Special Session">
+  <meta property="og:description" content="Evolutionary Computation for Sustainable Transportation and Logistics. Accepted IEEE CEC 2027 Special Session. Full papers are due 28 February 2027.">
+  <meta property="og:url" content="https://erickrdze.github.io/cec2027-ec-transport/">
+  <meta property="og:image" content="https://erickrdze.github.io/cec2027-ec-transport/images/ecstl-social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ECSTL 2027, IEEE CEC 2027, Edinburgh. Full paper deadline: 28 February 2027.">
+  <meta name="twitter:card" content="summary_large_image">
   <style>
     :root {
       --ink: #173229;
@@ -124,6 +134,21 @@
       text-decoration: none;
     }
     .hero-link:hover { background: rgba(255, 255, 255, .08); }
+    .hero-deadline { margin-bottom: 14px; font-size: .95rem; }
+    .hero-actions, .submission-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
+    .submit-link {
+      display: inline-block;
+      padding: 10px 15px;
+      border: 1px solid transparent;
+      border-radius: 4px;
+      background: var(--green);
+      color: #fff;
+      font-size: .9rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .hero .submit-link { background: var(--accent); color: var(--ink); }
+    .submit-link:hover { text-decoration: underline; }
     main section { padding: 58px 0; }
     main section + section { border-top: 1px solid var(--line); }
     .section-tint { background: var(--cream); }
@@ -175,11 +200,14 @@
       background: var(--green);
     }
     .text-link { display: inline-block; font-weight: 700; }
+    .submission-steps { padding-left: 1.4em; }
+    .submission-steps li + li { margin-top: 6px; }
     .dates-table { width: 100%; max-width: 760px; border-collapse: collapse; }
     .dates-table th,
     .dates-table td { padding: 12px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
     .dates-table th { width: 190px; padding-left: 0; color: var(--green); font-size: .92rem; }
     .dates-table td { padding-right: 0; color: #31483f; }
+    .dates-table .deadline td { color: var(--green); font-weight: 700; }
     .date-note { margin: 24px 0 0; color: var(--muted); font-size: .88rem; }
     .organisers { background: var(--cream); }
     .people {
@@ -275,11 +303,15 @@
         </nav>
       </div>
       <div class="hero">
-        <p class="conference-label">Proposed Special Session | IEEE CEC 2027</p>
+        <p class="conference-label">Accepted Special Session | IEEE CEC 2027</p>
         <h1>Evolutionary Computation for Sustainable Transportation and Logistics</h1>
         <p class="event-details">25–28 July 2027 | Edinburgh, Scotland, UK</p>
-        <p class="hero-intro">This proposed special session focuses on the development and application of evolutionary computation methods for optimisation problems in transportation and logistics. It aims to bring together researchers working on evolutionary algorithms, intelligent transportation systems, logistics and operations research.</p>
-        <a class="hero-link" href="#topics">View Topics of Interest</a>
+        <p class="hero-intro">The session invites research on evolutionary algorithms for sustainable transportation and logistics, from vehicle routing and traffic control to fleet electrification and resilient networks.</p>
+        <p class="hero-deadline"><strong>Full paper deadline:</strong> <time datetime="2027-02-28">28 February 2027</time></p>
+        <div class="hero-actions">
+          <a class="submit-link" href="https://edas.info/N35695">Submit a Paper</a>
+          <a class="hero-link" href="#topics">Topics of Interest</a>
+        </div>
       </div>
     </div>
   </header>
@@ -288,9 +320,8 @@
       <div class="narrow">
         <h2>About the Special Session</h2>
         <div class="prose">
-          <p>Transportation and logistics involve complex optimisation problems characterised by dynamic operating environments, uncertain demand, large search spaces, operational constraints and multiple, often conflicting objectives.</p>
-          <p>This special session focuses on the use of evolutionary computation to address optimisation problems arising in transportation, mobility and logistics. It welcomes both methodological contributions and application-oriented studies involving evolutionary and hybrid optimisation approaches.</p>
-          <p>Contributions may address the design, adaptation and evaluation of evolutionary algorithms for realistic transportation problems, including issues related to uncertainty, scalability, computational cost and multiple objectives.</p>
+          <p>Transportation and logistics decisions often involve trade-offs among cost, travel time, service reliability, energy use and emissions. Uncertain demand, disruptions and operational constraints make those trade-offs harder to assess.</p>
+          <p>The session welcomes new evolutionary and hybrid methods motivated by transportation and logistics problems, as well as application studies that show how these methods can be adapted or evaluated under realistic operating conditions.</p>
         </div>
       </div>
     </section>
@@ -305,8 +336,8 @@
               <li>Vehicle routing, fleet management and transportation scheduling</li>
               <li>Traffic signal control, network design and congestion management</li>
               <li>Public transport, shared mobility and demand-responsive transport</li>
-              <li>Sustainable mobility, electric vehicles and charging infrastructure</li>
-              <li>Freight transportation, urban logistics and supply chain optimisation</li>
+              <li>Sustainable mobility, electric fleets and energy-efficient charging</li>
+              <li>Freight transportation, urban logistics and emission-aware supply chain optimisation</li>
               <li>Transportation infrastructure planning, resilience and disruption management</li>
             </ul>
           </div>
@@ -326,10 +357,21 @@
     </section>
     <section id="submission">
       <div class="narrow">
-        <h2>Submission</h2>
+        <h2>Paper Submission</h2>
         <div class="prose">
-          <p>Original and unpublished research papers are welcome. Following acceptance of the special session proposal, submissions will be handled through the official IEEE CEC 2027 submission system and will follow the conference's review and publication procedures.</p>
-          <a class="text-link" href="https://ieeecec.org/2027/authors/call-for-papers" target="_blank" rel="noreferrer">IEEE CEC 2027 Call for Papers</a>
+          <p>We invite original, unpublished research papers that are not under review elsewhere. Full papers must use the IEEE conference format and be no longer than eight pages, including figures, tables and references. Submit an anonymised manuscript for double-anonymous review. Special session papers follow the same review procedures and standards as regular conference papers.</p>
+          <h3>How to submit</h3>
+          <ol class="submission-steps">
+            <li>Prepare your manuscript using the <a href="https://ieeecec.org/2027/initial-paper-submission-instructions">official full paper submission instructions</a>.</li>
+            <li>Sign in to the IEEE CEC 2027 submission portal in EDAS.</li>
+            <li>In the list of research topics, select <strong>Evolutionary Computation for Sustainable Transportation and Logistics</strong>.</li>
+            <li>Complete your submission by <time datetime="2027-02-28">28 February 2027</time>.</li>
+          </ol>
+          <p>Accepted and presented papers are included in the conference proceedings in accordance with IEEE CEC 2027 publication policies.</p>
+          <div class="submission-links">
+            <a class="submit-link" href="https://edas.info/N35695">Submit a Paper via EDAS</a>
+            <a class="text-link" href="https://ieeecec.org/2027/authors/call-for-papers">IEEE CEC 2027 Call for Papers</a>
+          </div>
         </div>
       </div>
     </section>
@@ -338,20 +380,21 @@
         <h2>Important Dates</h2>
         <table class="dates-table">
           <tbody>
-            <tr><th scope="row"><time datetime="2027-02-28">28 February 2027</time></th><td>Full Paper Submission Deadline</td></tr>
+            <tr class="deadline"><th scope="row"><time datetime="2027-02-28">28 February 2027</time></th><td>Full Paper Submission Deadline</td></tr>
             <tr><th scope="row"><time datetime="2027-04-07">7 April 2027</time></th><td>Paper Acceptance Notification</td></tr>
             <tr><th scope="row"><time datetime="2027-05-01">1 May 2027</time></th><td>Final Paper Submission Deadline</td></tr>
+            <tr><th scope="row"><time datetime="2027-05-01">1 May 2027</time></th><td>Early Registration Deadline</td></tr>
             <tr><th scope="row"><time datetime="2027-07-25">25–28 July 2027</time></th><td>IEEE CEC 2027, Edinburgh</td></tr>
           </tbody>
         </table>
-        <p class="date-note">Dates are subject to change. Please refer to the <a href="https://ieeecec.org/2027" target="_blank" rel="noreferrer">official IEEE CEC 2027 website</a> for the latest information.</p>
+        <p class="date-note">The full paper deadline will not be extended. See the <a href="https://ieeecec.org/2027">official IEEE CEC 2027 website</a> for the latest information.</p>
       </div>
     </section>
     <section class="organisers" id="organisers">
       <div class="wrap">
         <h2>Organisers</h2>
         <div class="people">
-          <article class="person"><img src="images/erick.png" alt="Portrait of Erick Rodríguez-Esparza" loading="lazy"><div><h3>Erick Rodríguez-Esparza</h3><p>University of Deusto<br>Spain</p><p class="expertise">Evolutionary Computation &bull; Intelligent Transportation Systems</p><p class="role">Corresponding organiser</p><div class="person-links"><a href="mailto:erick.rodriguez@deusto.es">erick.rodriguez@deusto.es</a><a href="https://www.deusto.es/en/home/we-are-deusto/team/researchers/65752/investigador" target="_blank" rel="noreferrer">Research profile</a></div></div></article>
+          <article class="person"><img src="images/erick.png" alt="Portrait of Erick Rodríguez-Esparza" loading="lazy"><div><h3>Erick Rodríguez-Esparza</h3><p>University of Deusto<br>Spain</p><p class="expertise">Evolutionary Computation &bull; Intelligent Transportation Systems</p><p class="role">Corresponding organiser</p><div class="person-links"><a href="mailto:erick.rodriguez@deusto.es">erick.rodriguez@deusto.es</a><a href="https://erickrdze.github.io/" target="_blank" rel="noreferrer">Research profile</a></div></div></article>
           <article class="person"><img src="images/diego.png" alt="Portrait of Diego Oliva" loading="lazy"><div><h3>Diego Oliva</h3><p>Universidad de Guadalajara<br>Mexico</p><p class="expertise">Evolutionary Computation &bull; Swarm and Hybrid Metaheuristics</p><div class="person-links"><a href="mailto:diego.oliva@cucei.udg.mx">diego.oliva@cucei.udg.mx</a><a href="https://diegoliva.com/" target="_blank" rel="noreferrer">Research profile</a></div></div></article>
           <article class="person"><img src="images/gregor.jpg" alt="Portrait of Gregor Papa" loading="lazy"><div><h3>Gregor Papa</h3><p>Jožef Stefan Institute<br>Slovenia</p><p class="expertise">Metaheuristic Optimisation &bull; Adaptive Algorithms</p><div class="person-links"><a href="mailto:gregor.papa@ijs.si">gregor.papa@ijs.si</a><a href="https://cs.ijs.si/papa/" target="_blank" rel="noreferrer">Research profile</a></div></div></article>
         </div>
@@ -360,8 +403,8 @@
   </main>
   <footer>
     <div class="wrap footer-grid">
-      <div><p class="footer-title">ECSTL 2027 | Proposed Special Session</p><p>IEEE Congress on Evolutionary Computation 2027</p></div>
-      <div><p>This is an independent website for a proposed special session. Acceptance by IEEE CEC 2027 has not yet been confirmed.</p><a href="https://ieeecec.org/2027" target="_blank" rel="noreferrer">Official IEEE CEC 2027 website</a></div>
+      <div><p class="footer-title">ECSTL 2027 | Accepted Special Session</p><p>2027 IEEE Congress on Evolutionary Computation</p></div>
+      <div><p>This website is maintained by the special session organisers.</p><a href="https://ieeecec.org/2027">Official IEEE CEC 2027 website</a></div>
     </div>
   </footer>
 </body>
